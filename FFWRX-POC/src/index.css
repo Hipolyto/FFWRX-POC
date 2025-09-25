@@ -1,0 +1,8 @@
+/* Minimal global styles; rely on MUI's CssBaseline for normalization */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
